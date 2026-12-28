@@ -199,7 +199,7 @@ Complete Block 1 before building business workflows. Within Block 1, work in thi
 ## Status
 
 - [x] Repository created.
-- [ ] Block 1 — Foundation and architecture.
+- [~] Block 1 — Foundation and architecture (in progress; repository skeleton, core docs, schema draft, contracts, CI, and baseline policy tests added).
 - [ ] Block 2 — Product Intelligence.
 - [ ] Block 3 — Supplier Intelligence.
 - [ ] Block 4 — Landing Page Intelligence.
